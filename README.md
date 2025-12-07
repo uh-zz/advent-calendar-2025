@@ -4,7 +4,7 @@ This repository contains verification code for `FIPS 140-3 mode` introduced in G
 
 # Install
 
-To use features supported in Go 1.26, install `gotip`. (Go1.26 has not been released in 2025/12.)
+To use features supported in Go 1.26, install `gotip`. (Go 1.26 has not been released in 2025/12.)
 
 ```
 make gotip-install
